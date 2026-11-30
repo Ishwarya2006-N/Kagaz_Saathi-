@@ -1,0 +1,364 @@
+{
+  "id": "disability-pension",
+  "version": "1.0.0",
+  "routeSlug": "disability-pension",
+  "schemeIds": ["tn-daps", "central-igndps"],
+  "category": "disability_pension",
+  "title": {
+    "en-IN": "Disability Pension Application Preparation",
+    "ta-IN": "மாற்றுத்திறனாளி ஓய்வூதிய விண்ணப்பத் தயாரிப்பு",
+    "kn-IN": "ವಿಶೇಷ ಚೇತನರ ಪಿಂಚಣಿ ಅರ್ಜಿ ಸಿದ್ಧತೆ",
+    "hi-IN": "दिव्यांग पेंशन आवेदन तैयारी"
+  },
+  "description": {
+    "en-IN": "Voice-guided preparation draft for State (DAPS) and Central (IGNDPS) Disability Pension schemes.",
+    "ta-IN": "மாநில மற்றும் மத்திய மாற்றுத்திறனாளி ஓய்வூதிய திட்டங்களுக்கான குரல் வழி வரைவு.",
+    "kn-IN": "ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರ ವಿಶೇಷ ಚೇತನರ ಪಿಂಚಣಿ ಯೋಜನೆಗಳಿಗಾಗಿ ಧ್ವನಿ-ಮಾರ್ಗದರ್ಶಿತ ಕರಡು.",
+    "hi-IN": "राज्य और केंद्र दिव्यांग पेंशन योजनाओं के लिए आवाज-सहायता प्राप्त ड्राफ्ट।"
+  },
+  "supportedLanguages": ["ta-IN", "kn-IN", "hi-IN", "en-IN"],
+  "pdfFilename": "SwarSathi_Disability_Pension_Draft.pdf",
+  "officialSourceReference": {
+    "authorityName": "TNeGA / NSAP Social Welfare",
+    "sourceTitle": "TNeGA Differently Abled Pension & NSAP IGNDPS",
+    "sourceUrl": "https://www.myscheme.gov.in/schemes/igndps",
+    "verificationStatus": "partially_verified"
+  },
+  "declarationText": {
+    "en-IN": "I confirm that the details above were spoken and reviewed by me for preparing this Disability Pension draft. Medical board disability assessment, UDID, and income criteria will be verified by the competent authority.",
+    "ta-IN": "மாற்றுத்திறனாளி ஓய்வூதிய வரைவுப் படிவத்தைத் தயாரிக்க மேலே உள்ள விவரங்கள் என்னால் கூறப்பட்டு சரிபார்க்கப்பட்டன என்பதை உறுதிப்படுத்துகிறேன்.",
+    "kn-IN": "ವಿಶೇಷ ಚೇತನರ ಪಿಂಚಣಿ ಕರಡು ತಯಾರಿಸಲು ಮೇಲಿನ ವಿವರಗಳನ್ನು ನನ್ನಿಂದ ಹೇಳಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂದು ದೃಢೀಕರಿಸುತ್ತೇನೆ.",
+    "hi-IN": "मैं पुष्टि करता/करती हूँ कि इस दिव्यांग पेंशन ड्राफ्ट के लिए ऊपर दिए गए विवरण मेरे द्वारा बोलकर दर्ज किए और जांचे गए हैं।"
+  },
+  "documentChecklist": [
+    {
+      "en-IN": "UDID Card or Medical Board Disability Certificate (40%+ / 80%+ as applicable)",
+      "ta-IN": "UDID அட்டை அல்லது மருத்துவ வாரிய மாற்றுத்திறனாளி சான்றிதழ் (40%+ / 80%+)",
+      "kn-IN": "ಯುಡಿಐಡಿ ಕಾರ್ಡ್ ಅಥವಾ ವೈದ್ಯಕೀಯ ಮಂಡಳಿಯ ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣಪತ್ರ (40%+ / 80%+)",
+      "hi-IN": "यूडीआईडी (UDID) कार्ड या मेडिकल बोर्ड दिव्यांगता प्रमाण पत्र (40%+ / 80%+)"
+    },
+    {
+      "en-IN": "Aadhaar card and Age proof",
+      "ta-IN": "ஆதார் அட்டை மற்றும் வயதுச் சான்று",
+      "kn-IN": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ವಯಸ್ಸಿನ ಪುರಾವೆ",
+      "hi-IN": "आधार कार्ड और आयु प्रमाण"
+    },
+    {
+      "en-IN": "Address / Residence proof and BPL or Income certificate if required",
+      "ta-IN": "முகவரிச் சான்று மற்றும் தேவையானால் வருமான / BPL சான்றிதழ்",
+      "kn-IN": "ವಿಳಾಸ ಪುರಾವೆ ಮತ್ತು ಅಗತ್ಯವಿದ್ದರೆ ಆದಾಯ / ಬಿಪಿಎಲ್ ಪ್ರಮಾಣಪತ್ರ",
+      "hi-IN": "निवास प्रमाण और आवश्यकतानुसार आय / बीपीएल प्रमाण पत्र"
+    },
+    {
+      "en-IN": "Bank account passbook copy for direct benefit transfer",
+      "ta-IN": "நேரடிப் பணப் பரிமாற்றத்திற்கான வங்கி கணக்குப் புத்தக நகல்",
+      "kn-IN": "ನೇರ ನಗದು ವರ್ಗಾವಣೆಗಾಗಿ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಪ್ರತಿ",
+      "hi-IN": "प्रत्यक्ष लाभ अंतरण (DBT) हेतु बैंक पासबुक की प्रति"
+    }
+  ],
+  "fields": [
+    {
+      "id": "full_name",
+      "order": 1,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Full Name",
+        "ta-IN": "முழுப் பெயர்",
+        "kn-IN": "ಪೂರ್ಣ ಹೆಸರು",
+        "hi-IN": "पूरा नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say your full name.",
+        "ta-IN": "தயவுசெய்து உங்கள் முழுப் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना पूरा नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "father_or_husband_name",
+      "order": 2,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Father / Spouse / Guardian Name",
+        "ta-IN": "தந்தை / துணைவர் / பாதுகாவலர் பெயர்",
+        "kn-IN": "ತಂದೆ / ಸಂಗಾತಿ / ಪೋಷಕರ ಹೆಸರು",
+        "hi-IN": "पिता / जीवनसाथी / अभिभावक का नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say your father's, spouse's, or guardian's name.",
+        "ta-IN": "உங்கள் தந்தை, துணைவர் அல்லது பாதுகாவலர் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ತಂದೆ, ಸಂಗಾತಿ ಅಥವಾ ಪೋಷಕರ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने पिता, जीवनसाथी या अभिभावक का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "date_of_birth",
+      "order": 3,
+      "type": "date",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Date of Birth",
+        "ta-IN": "பிறந்த தேதி",
+        "kn-IN": "ಜನ್ಮ ದಿನಾಂಕ",
+        "hi-IN": "जन्म तिथि"
+      },
+      "prompts": {
+        "en-IN": "Please say your date of birth, including day, month, and year.",
+        "ta-IN": "உங்கள் பிறந்த தேதி, மாதம் மற்றும் வருடத்தைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹುಟ್ಟಿದ ದಿನ, ತಿಂಗಳು ಮತ್ತು ವರ್ಷವನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपनी जन्म तिथि, महीना और साल बताएं।"
+      },
+      "validation": { "minAgeYears": 18 }
+    },
+    {
+      "id": "gender",
+      "order": 4,
+      "type": "select",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Gender",
+        "ta-IN": "பாலினம்",
+        "kn-IN": "ಲಿಂಗ",
+        "hi-IN": "लिंग"
+      },
+      "prompts": {
+        "en-IN": "Please say your gender: Female, Male, or Other.",
+        "ta-IN": "உங்கள் பாலினத்தைச் சொல்லுங்கள்: பெண், ஆண், அல்லது மற்றவை.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಲಿಂಗವನ್ನು ಹೇಳಿ: ಮಹಿಳೆ, ಪುರುಷ, ಅಥವಾ ಇತರೆ.",
+        "hi-IN": "कृपया अपना लिंग बताएं: महिला, पुरुष, या अन्य।"
+      },
+      "options": [
+        {
+          "value": "female",
+          "label": {
+            "en-IN": "Female",
+            "ta-IN": "பெண்",
+            "kn-IN": "ಮಹಿಳೆ",
+            "hi-IN": "महिला"
+          },
+          "synonyms": ["female", "woman", "பெண்", "ಮಹಿಳೆ", "महिला"]
+        },
+        {
+          "value": "male",
+          "label": {
+            "en-IN": "Male",
+            "ta-IN": "ஆண்",
+            "kn-IN": "ಪುರುಷ",
+            "hi-IN": "पुरुष"
+          },
+          "synonyms": ["male", "man", "ஆண்", "ಪುರುಷ", "पुरुष"]
+        },
+        {
+          "value": "other",
+          "label": {
+            "en-IN": "Other",
+            "ta-IN": "மற்றவை",
+            "kn-IN": "ಇತರೆ",
+            "hi-IN": "अन्य"
+          },
+          "synonyms": ["other", "transgender", "மற்றவை", "ಇತರೆ", "अन्य"]
+        }
+      ]
+    },
+    {
+      "id": "disability_percentage_band",
+      "order": 5,
+      "type": "select",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Certified Disability Percentage",
+        "ta-IN": "சான்றளிக்கப்பட்ட மாற்றுத்திறன் சதவீதம்",
+        "kn-IN": "ಪ್ರಮಾಣೀಕೃತ ಅಂಗವೈಕಲ್ಯ ಶೇಕಡಾವಾರು",
+        "hi-IN": "प्रमाणित दिव्यांगता प्रतिशत"
+      },
+      "prompts": {
+        "en-IN": "What is your certified disability percentage: 40 to 79 percent, or 80 percent and above?",
+        "ta-IN": "உங்கள் மாற்றுத்திறன் சான்றிதழ் சதவீதம் என்ன: 40 முதல் 79 சதவீதம் அல்லது 80 சதவீதத்திற்கு மேல்?",
+        "kn-IN": "ನಿಮ್ಮ ಪ್ರಮಾಣೀಕೃತ ಅಂಗವೈಕಲ್ಯ ಶೇಕಡಾವಾರು ಎಷ್ಟು: 40 ರಿಂದ 79 ಶೇಕಡಾ ಅಥವಾ 80 ಶೇಕಡಾ ಮತ್ತು ಅದಕ್ಕಿಂತ ಹೆಚ್ಚು?",
+        "hi-IN": "आपका प्रमाणित दिव्यांगता प्रतिशत कितना है: 40 से 79 प्रतिशत या 80 प्रतिशत से अधिक?"
+      },
+      "options": [
+        {
+          "value": "40_to_79",
+          "label": {
+            "en-IN": "40% to 79%",
+            "ta-IN": "40% முதல் 79%",
+            "kn-IN": "40% ರಿಂದ 79%",
+            "hi-IN": "40% से 79%"
+          },
+          "synonyms": ["40", "50", "60", "70", "79", "40%", "40 to 79", "benchmark"]
+        },
+        {
+          "value": "80_plus",
+          "label": {
+            "en-IN": "80% or above",
+            "ta-IN": "80% அல்லது அதற்கு மேல்",
+            "kn-IN": "80% ಅಥವಾ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚು",
+            "hi-IN": "80% या अधिक"
+          },
+          "synonyms": ["80", "85", "90", "100", "80%", "above", "severe", "80 plus"]
+        }
+      ]
+    },
+    {
+      "id": "village",
+      "order": 6,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Village / Town",
+        "ta-IN": "கிராமம் / நகரம்",
+        "kn-IN": "ಗ್ರಾಮ / ಪಟ್ಟಣ",
+        "hi-IN": "गाँव / शहर"
+      },
+      "prompts": {
+        "en-IN": "Please say your village or town name.",
+        "ta-IN": "உங்கள் கிராமம் அல்லது நகரத்தின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಗ್ರಾಮ ಅಥವಾ ಪಟ್ಟಣದ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने गाँव या शहर का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "district",
+      "order": 7,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "District",
+        "ta-IN": "மாவட்டம்",
+        "kn-IN": "ಜಿಲ್ಲೆ",
+        "hi-IN": "जिला"
+      },
+      "prompts": {
+        "en-IN": "Please say your district name.",
+        "ta-IN": "உங்கள் மாவட்டத்தின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने जिले का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "udid_card_status",
+      "order": 8,
+      "type": "select",
+      "required": false,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "UDID Card Status (Optional)",
+        "ta-IN": "UDID அட்டை நிலை (விருப்பம்)",
+        "kn-IN": "ಯುಡಿಐಡಿ ಕಾರ್ಡ್ ಸ್ಥಿತಿ (ಐಚ್ಛಿಕ)",
+        "hi-IN": "UDID कार्ड स्थिति (वैकल्पिक)"
+      },
+      "prompts": {
+        "en-IN": "Do you have a UDID card already? Say Have UDID, Applied, or Not Yet (or leave blank).",
+        "ta-IN": "உங்களிடம் ஏற்கனவே UDID அட்டை உள்ளதா? உள்ளது, விண்ணப்பித்துள்ளேன், அல்லது இல்லை எனச் சொல்லுங்கள்.",
+        "kn-IN": "ನಿಮ್ಮ ಬಳಿ ಈಗಾಗಲೇ ಯುಡಿಐಡಿ ಕಾರ್ಡ್ ಇದೆಯೇ? ಇದೆ, ಅರ್ಜಿ ಸಲ್ಲಿಸಲಾಗಿದೆ, ಅಥವಾ ಇಲ್ಲ ಎಂದು ಹೇಳಿ.",
+        "hi-IN": "क्या आपके पास पहले से UDID कार्ड है? है, आवेदन किया है, या अभी नहीं कहें।"
+      },
+      "options": [
+        {
+          "value": "available",
+          "label": {
+            "en-IN": "Have UDID Card",
+            "ta-IN": "UDID அட்டை உள்ளது",
+            "kn-IN": "ಯುಡಿಐಡಿ ಕಾರ್ಡ್ ಇದೆ",
+            "hi-IN": "UDID कार्ड उपलब्ध है"
+          },
+          "synonyms": ["yes", "have", "available", "udid", "ஆம்", "உள்ளது", "ಇದೆ", "हाँ", "है"]
+        },
+        {
+          "value": "applied",
+          "label": {
+            "en-IN": "Applied / Renewal Pending",
+            "ta-IN": "விண்ணப்பித்துள்ளேன்",
+            "kn-IN": "ಅರ್ಜಿ ಸಲ್ಲಿಸಲಾಗಿದೆ",
+            "hi-IN": "आवेदन किया है"
+          },
+          "synonyms": ["applied", "pending", "renew"]
+        },
+        {
+          "value": "not_yet",
+          "label": {
+            "en-IN": "Not Yet Issued",
+            "ta-IN": "இன்னும் பெறவில்லை",
+            "kn-IN": "ಇನ್ನೂ ಇಲ್ಲ",
+            "hi-IN": "अभी नहीं बना"
+          },
+          "synonyms": ["no", "not", "none", "இல்லை", "ಇಲ್ಲ", "नहीं"]
+        }
+      ]
+    },
+    {
+      "id": "aadhaar_number",
+      "order": 9,
+      "type": "sensitive_digits",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Aadhaar Number",
+        "ta-IN": "ஆதார் எண்",
+        "kn-IN": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
+        "hi-IN": "आधार संख्या"
+      },
+      "prompts": {
+        "en-IN": "Please say your 12 digit Aadhaar number.",
+        "ta-IN": "உங்கள் 12 இலக்க ஆதார் எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ 12 ಅಂಕಿಯ ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना 12 अंकों का आधार नंबर बताएं।"
+      },
+      "validation": { "minLength": 12, "maxLength": 12, "pattern": "^\\d{12}$" }
+    },
+    {
+      "id": "mobile_number",
+      "order": 10,
+      "type": "tel",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Mobile Number",
+        "ta-IN": "கைபேசி எண்",
+        "kn-IN": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "hi-IN": "मोबाइल नंबर"
+      },
+      "prompts": {
+        "en-IN": "Please say your 10 digit mobile number.",
+        "ta-IN": "உங்கள் 10 இலக்க கைபேசி எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना 10 अंकों का मोबाइल नंबर बताएं।"
+      },
+      "validation": { "minLength": 10, "maxLength": 10, "pattern": "^[6-9]\\d{9}$" }
+    },
+    {
+      "id": "bank_account_number",
+      "order": 11,
+      "type": "sensitive_digits",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Bank Account Number",
+        "ta-IN": "வங்கி கணக்கு எண்",
+        "kn-IN": "ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆ",
+        "hi-IN": "बैंक खाता संख्या"
+      },
+      "prompts": {
+        "en-IN": "Please say your bank account number.",
+        "ta-IN": "உங்கள் வங்கி கணக்கு எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना बैंक खाता नंबर बताएं।"
+      },
+      "validation": { "minLength": 9, "maxLength": 18, "pattern": "^\\d+$" }
+    }
+  ]
+}

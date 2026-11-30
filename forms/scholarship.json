@@ -1,0 +1,323 @@
+{
+  "id": "scholarship",
+  "version": "1.0.0",
+  "routeSlug": "scholarship",
+  "schemeIds": ["central-pms-sc", "tn-pudhumai-penn"],
+  "category": "student_scholarships",
+  "title": {
+    "en-IN": "Student Scholarship Application Preparation",
+    "ta-IN": "மாணவர் உதவித்தொகை விண்ணப்பத் தயாரிப்பு",
+    "kn-IN": "ವಿದ್ಯಾರ್ಥಿ ವೇತನ ಅರ್ಜಿ ಸಿದ್ಧತೆ",
+    "hi-IN": "छात्रवृत्ति आवेदन तैयारी"
+  },
+  "description": {
+    "en-IN": "Voice-guided preparation draft for NSP Post-Matric and State Higher Education Scholarships.",
+    "ta-IN": "NSP மற்றும் மாநில உயர்கல்வி உதவித்தொகை திட்டங்களுக்கான குரல் வழி வரைவு.",
+    "kn-IN": "ಎನ್‌ಎಸ್‌ಪಿ ಮತ್ತು ರಾಜ್ಯ ಉನ್ನತ ಶಿಕ್ಷಣ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕಾಗಿ ಧ್ವನಿ-ಮಾರ್ಗದರ್ಶಿತ ಕರಡು.",
+    "hi-IN": "एनएसपी (NSP) और राज्य उच्च शिक्षा छात्रवृत्ति के लिए आवाज-सहायता प्राप्त ड्राफ्ट।"
+  },
+  "supportedLanguages": ["ta-IN", "kn-IN", "hi-IN", "en-IN"],
+  "pdfFilename": "SwarSathi_Scholarship_Preparation_Draft.pdf",
+  "officialSourceReference": {
+    "authorityName": "National Scholarship Portal / Social Justice",
+    "sourceTitle": "NSP Scholarship Guidelines & Scheme Eligibility",
+    "sourceUrl": "https://scholarships.gov.in/All-Scholarships",
+    "verificationStatus": "verified"
+  },
+  "declarationText": {
+    "en-IN": "I confirm that the student details above were spoken and reviewed by me for preparing this Scholarship draft. Institution verification, income/community certificates, and OTR registration must be completed on the official portal.",
+    "ta-IN": "உதவித்தொகை வரைவுப் படிவத்தைத் தயாரிக்க மேலே உள்ள மாணவர் விவரங்கள் என்னால் கூறப்பட்டு சரிபார்க்கப்பட்டன என்பதை உறுதிப்படுத்துகிறேன்.",
+    "kn-IN": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಕರಡು ತಯಾರಿಸಲು ಮೇಲಿನ ವಿದ್ಯಾರ್ಥಿ ವಿವರಗಳನ್ನು ನನ್ನಿಂದ ಹೇಳಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂದು ದೃಢೀಕರಿಸುತ್ತೇನೆ.",
+    "hi-IN": "मैं पुष्टि करता/करती हूँ कि इस छात्रवृत्ति ड्राफ्ट के लिए ऊपर दिए गए छात्र विवरण मेरे द्वारा बोलकर दर्ज किए और जांचे गए हैं।"
+  },
+  "documentChecklist": [
+    {
+      "en-IN": "Student Bonafide Certificate / College Admission ID from current institution",
+      "ta-IN": "தற்போதைய கல்வி நிறுவனத்தின் மாணவர் சான்றிதழ் (Bonafide) / சேர்க்கை அடையாள அட்டை",
+      "kn-IN": "ಪ್ರಸ್ತುತ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಯ ಬೋನಾಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ / ಪ್ರವೇಶ ಗುರುತಿನ ಚೀಟಿ",
+      "hi-IN": "वर्तमान संस्थान से बोनाफाइड प्रमाण पत्र / प्रवेश पहचान पत्र"
+    },
+    {
+      "en-IN": "Previous qualifying examination marksheet (Class 10 / 12 / Semester)",
+      "ta-IN": "முந்தைய தகுதித் தேர்வு மதிப்பெண் சான்றிதழ் (10 / 12 / செமஸ்டர்)",
+      "kn-IN": "ಹಿಂದಿನ ಅರ್ಹತಾ ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿ (10 / 12 / ಸೆಮಿಸ್ಟರ್)",
+      "hi-IN": "पिछली उत्तीर्ण परीक्षा की अंकतालिका (कक्षा 10 / 12 / सेमेस्टर)"
+    },
+    {
+      "en-IN": "Annual Family Income Certificate (and Community/Caste Certificate where applicable)",
+      "ta-IN": "குடும்ப ஆண்டு வருமானச் சான்றிதழ் (மற்றும் சாதிச் சான்றிதழ்)",
+      "kn-IN": "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ)",
+      "hi-IN": "वार्षिक पारिवारिक आय प्रमाण पत्र (तथा लागू होने पर जाति प्रमाण पत्र)"
+    },
+    {
+      "en-IN": "Aadhaar-seeded Student Bank Passbook (mandatory for DBT)",
+      "ta-IN": "ஆதார் இணைக்கப்பட்ட மாணவர் வங்கி கணக்குப் புத்தகம் (DBT)",
+      "kn-IN": "ಆಧಾರ್ ಜೋಡಣೆಗೊಂಡ ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+      "hi-IN": "आधार-सीडेड छात्र बैंक पासबुक (DBT हेतु आवश्यक)"
+    }
+  ],
+  "fields": [
+    {
+      "id": "full_name",
+      "order": 1,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Student Full Name",
+        "ta-IN": "மாணவர் முழுப் பெயர்",
+        "kn-IN": "ವಿದ್ಯಾರ್ಥಿಯ ಪೂರ್ಣ ಹೆಸರು",
+        "hi-IN": "छात्र का पूरा नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say the student's full name as on school or college records.",
+        "ta-IN": "பள்ளி அல்லது கல்லூரி பதிவின்படி மாணவரின் முழுப் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ಶಾಲೆ ಅಥವಾ ಕಾಲೇಜು ದಾಖಲೆಗಳ ಪ್ರಕಾರ ವಿದ್ಯಾರ್ಥಿಯ ಪೂರ್ಣ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया स्कूल या कॉलेज रिकॉर्ड के अनुसार छात्र का पूरा नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "father_or_husband_name",
+      "order": 2,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Father / Mother / Guardian Name",
+        "ta-IN": "தந்தை / தாய் / பாதுகாவலர் பெயர்",
+        "kn-IN": "ತಂದೆ / ತಾಯಿ / ಪೋಷಕರ ಹೆಸರು",
+        "hi-IN": "पिता / माता / अभिभावक का नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say your parent or guardian's full name.",
+        "ta-IN": "உங்கள் பெற்றோர் அல்லது பாதுகாவலரின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪೋಷಕರ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने माता-पिता या अभिभावक का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "date_of_birth",
+      "order": 3,
+      "type": "date",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Date of Birth",
+        "ta-IN": "பிறந்த தேதி",
+        "kn-IN": "ಜನ್ಮ ದಿನಾಂಕ",
+        "hi-IN": "जन्म तिथि"
+      },
+      "prompts": {
+        "en-IN": "Please say the student's date of birth, including day, month, and year.",
+        "ta-IN": "மாணவரின் பிறந்த தேதி, மாதம் மற்றும் வருடத்தைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ವಿದ್ಯಾರ್ಥಿಯ ಹುಟ್ಟಿದ ದಿನ, ತಿಂಗಳು ಮತ್ತು ವರ್ಷವನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया छात्र की जन्म तिथि, महीना और साल बताएं।"
+      },
+      "validation": { "minAgeYears": 14 }
+    },
+    {
+      "id": "gender",
+      "order": 4,
+      "type": "select",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Gender",
+        "ta-IN": "பாலினம்",
+        "kn-IN": "ಲಿಂಗ",
+        "hi-IN": "लिंग"
+      },
+      "prompts": {
+        "en-IN": "Please say gender: Female, Male, or Other.",
+        "ta-IN": "பாலினத்தைச் சொல்லுங்கள்: பெண், ஆண், அல்லது மற்றவை.",
+        "kn-IN": "ಲಿಂಗವನ್ನು ಹೇಳಿ: ಮಹಿಳೆ, ಪುರುಷ, ಅಥವಾ ಇತರೆ.",
+        "hi-IN": "कृपया लिंग बताएं: महिला, पुरुष, या अन्य।"
+      },
+      "options": [
+        {
+          "value": "female",
+          "label": {
+            "en-IN": "Female",
+            "ta-IN": "பெண்",
+            "kn-IN": "ಮಹಿಳೆ",
+            "hi-IN": "महिला"
+          },
+          "synonyms": ["female", "woman", "girl", "பெண்", "ಮಹಿಳೆ", "महिला"]
+        },
+        {
+          "value": "male",
+          "label": {
+            "en-IN": "Male",
+            "ta-IN": "ஆண்",
+            "kn-IN": "ಪುರುಷ",
+            "hi-IN": "पुरुष"
+          },
+          "synonyms": ["male", "man", "boy", "ஆண்", "ಪುರುಷ", "पुरुष"]
+        },
+        {
+          "value": "other",
+          "label": {
+            "en-IN": "Other",
+            "ta-IN": "மற்றவை",
+            "kn-IN": "ಇತರೆ",
+            "hi-IN": "अन्य"
+          },
+          "synonyms": ["other", "transgender", "மற்றவை", "ಇತರೆ", "अन्य"]
+        }
+      ]
+    },
+    {
+      "id": "education_level",
+      "order": 5,
+      "type": "select",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Current Course Level",
+        "ta-IN": "தற்போதைய படிப்பு நிலை",
+        "kn-IN": "ಪ್ರಸ್ತುತ ವ್ಯಾಸಂಗದ ಹಂತ",
+        "hi-IN": "वर्तमान पाठ्यक्रम स्तर"
+      },
+      "prompts": {
+        "en-IN": "What is the current course level: Class 11–12 or ITI, Undergraduate Degree/Diploma, or Postgraduate?",
+        "ta-IN": "தற்போதைய படிப்பு நிலை என்ன: 11–12 / ITI, இளங்கலை / டிப்ளமோ, அல்லது முதுகலை?",
+        "kn-IN": "ಪ್ರಸ್ತುತ ಕೋರ್ಸ್ ಹಂತ ಯಾವುದು: 11–12 / ITI, ಪದವಿ / ಡಿಪ್ಲೊಮಾ, ಅಥವಾ ಸ್ನಾತಕೋತ್ತರ?",
+        "hi-IN": "वर्तमान पाठ्यक्रम स्तर क्या है: कक्षा 11–12 / आईटीआई, स्नातक / डिप्लोमा, या स्नातकोत्तर?"
+      },
+      "options": [
+        {
+          "value": "higher_secondary",
+          "label": {
+            "en-IN": "Class 11–12 / ITI",
+            "ta-IN": "வகுப்பு 11–12 / ITI",
+            "kn-IN": "ತರಗತಿ 11–12 / ITI",
+            "hi-IN": "कक्षा 11–12 / ITI"
+          },
+          "synonyms": ["11", "12", "iti", "plus two", "higher secondary", "school"]
+        },
+        {
+          "value": "undergraduate",
+          "label": {
+            "en-IN": "Undergraduate / Diploma",
+            "ta-IN": "இளங்கலை பட்டம் / டிப்ளமோ",
+            "kn-IN": "ಪದವಿ / ಡಿಪ್ಲೊಮಾ",
+            "hi-IN": "स्नातक / डिप्लोमा"
+          },
+          "synonyms": ["ug", "degree", "diploma", "bachelor", "bsc", "ba", "btech", "be", "college", "undergraduate"]
+        },
+        {
+          "value": "postgraduate",
+          "label": {
+            "en-IN": "Postgraduate / Professional",
+            "ta-IN": "முதுகலை / தொழிற்கல்வி",
+            "kn-IN": "ಸ್ನಾತಕೋತ್ತರ / ವೃತ್ತಿಪರ",
+            "hi-IN": "स्नातकोत्तर / व्यावसायिक"
+          },
+          "synonyms": ["pg", "master", "msc", "ma", "mtech", "postgraduate", "phd"]
+        }
+      ]
+    },
+    {
+      "id": "institution_name",
+      "order": 6,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "School / College / Institution Name",
+        "ta-IN": "பள்ளி / கல்லூரி / கல்வி நிறுவனத்தின் பெயர்",
+        "kn-IN": "ಶಾಲೆ / ಕಾಲೇಜು / ಸಂಸ್ಥೆಯ ಹೆಸರು",
+        "hi-IN": "स्कूल / कॉलेज / संस्थान का नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say the name of your school, college, or institution.",
+        "ta-IN": "உங்கள் பள்ளி அல்லது கல்லூரியின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಶಾಲೆ ಅಥವಾ ಕಾಲೇಜಿನ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने स्कूल, कॉलेज या संस्थान का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 140 }
+    },
+    {
+      "id": "district",
+      "order": 7,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "District",
+        "ta-IN": "மாவட்டம்",
+        "kn-IN": "ಜಿಲ್ಲೆ",
+        "hi-IN": "जिला"
+      },
+      "prompts": {
+        "en-IN": "Please say your home or institution district name.",
+        "ta-IN": "உங்கள் மாவட்டத்தின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने जिले का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "mobile_number",
+      "order": 8,
+      "type": "tel",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Student / Parent Mobile Number",
+        "ta-IN": "மாணவர் / பெற்றோர் கைபேசி எண்",
+        "kn-IN": "ವಿದ್ಯಾರ್ಥಿ / ಪೋಷಕರ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "hi-IN": "छात्र / अभिभावक मोबाइल नंबर"
+      },
+      "prompts": {
+        "en-IN": "Please say the 10 digit mobile number for scholarship alerts.",
+        "ta-IN": "உதவித்தொகை தகவல்களுக்கான 10 இலக்க கைபேசி எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಮಾಹಿತಿಗಾಗಿ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "छात्रवृत्ति सूचना के लिए 10 अंकों का मोबाइल नंबर बताएं।"
+      },
+      "validation": { "minLength": 10, "maxLength": 10, "pattern": "^[6-9]\\d{9}$" }
+    },
+    {
+      "id": "bank_account_number",
+      "order": 9,
+      "type": "sensitive_digits",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Student Bank Account Number",
+        "ta-IN": "மாணவர் வங்கி கணக்கு எண்",
+        "kn-IN": "ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆ",
+        "hi-IN": "छात्र बैंक खाता संख्या"
+      },
+      "prompts": {
+        "en-IN": "Please say the student's Aadhaar-linked bank account number.",
+        "ta-IN": "மாணவரின் வங்கி கணக்கு எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया छात्र की बैंक खाता संख्या बताएं।"
+      },
+      "validation": { "minLength": 9, "maxLength": 18, "pattern": "^\\d+$" }
+    },
+    {
+      "id": "aadhaar_number",
+      "order": 10,
+      "type": "sensitive_digits",
+      "required": false,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Aadhaar Number (Optional Draft Note)",
+        "ta-IN": "ஆதார் எண் (விருப்பம்)",
+        "kn-IN": "ಆಧಾರ್ ಸಂಖ್ಯೆ (ಐಚ್ಛಿಕ)",
+        "hi-IN": "आधार संख्या (वैकल्पिक)"
+      },
+      "prompts": {
+        "en-IN": "If you wish to include your 12 digit Aadhaar number for your own draft checklist, say it now, or leave blank.",
+        "ta-IN": "வரைவுப் பட்டியலுக்காக 12 இலக்க ஆதார் எண்ணைச் சேர்க்க விரும்பினால் சொல்லுங்கள், அல்லது காலியாக விடலாம்.",
+        "kn-IN": "ಕರಡು ಪಟ್ಟಿಗಾಗಿ 12 ಅಂಕಿಯ ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ಸೇರಿಸಲು ಬಯಸಿದರೆ ಹೇಳಿ, ಅಥವಾ ಖಾಲಿ ಬಿಡಿ.",
+        "hi-IN": "यदि आप ड्राफ्ट के लिए 12 अंकों का आधार नंबर जोड़ना चाहते हैं तो बताएं, या खाली छोड़ दें।"
+      },
+      "validation": { "minLength": 12, "maxLength": 12, "pattern": "^\\d{12}$" }
+    }
+  ]
+}

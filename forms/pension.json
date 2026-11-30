@@ -1,0 +1,292 @@
+{
+  "id": "old-age-pension",
+  "version": "1.0.0",
+  "routeSlug": "pension",
+  "schemeIds": ["central-ignoaps", "tn-ignoaps"],
+  "category": "old_age_pension",
+  "pdfFilename": "SwarSathi-Old-Age-Pension-Draft.pdf",
+  "officialSourceReference": {
+    "authorityName": "NSAP / TNeGA Revenue Administration",
+    "sourceTitle": "IGNOAPS & TNeGA Old Age Pension Service Listing",
+    "sourceUrl": "https://www.myscheme.gov.in/schemes/ignoaps",
+    "verificationStatus": "partially_verified"
+  },
+  "declarationText": {
+    "en-IN": "I confirm that the details listed above were spoken and reviewed by me for preparing this Old Age Pension application draft.",
+    "ta-IN": "முதியோர் ஓய்வூதிய விண்ணப்ப வரைவுக்காக மேலே உள்ள விவரங்கள் என்னால் கூறப்பட்டு சரிபார்க்கப்பட்டன என்பதை உறுதிப்படுத்துகிறேன்.",
+    "kn-IN": "ವೃದ್ಧಾಪ್ಯ ಪಿಂಚಣಿ ಕರಡು ತಯಾರಿಸಲು ಮೇಲಿನ ವಿವರಗಳನ್ನು ನನ್ನಿಂದ ಹೇಳಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂದು ದೃಢೀಕರಿಸುತ್ತೇನೆ.",
+    "hi-IN": "मैं पुष्टि करता/करती हूँ कि इस वृद्धावस्था पेंशन आवेदन ड्राफ्ट के लिए ऊपर दिए गए विवरण मेरे द्वारा बोलकर दर्ज किए और जांचे गए हैं।"
+  },
+  "documentChecklist": [
+    {
+      "en-IN": "Age Proof (Birth Certificate, School TC, Voter ID, or Aadhaar Date of Birth)",
+      "ta-IN": "வயதுச் சான்று (பிறப்புச் சான்றிதழ், வாக்காளர் அட்டை அல்லது ஆதார்)",
+      "kn-IN": "ವಯಸ್ಸಿನ ಪುರಾವೆ (ಜನನ ಪ್ರಮಾಣಪತ್ರ, ಮತದಾರರ ಚೀಟಿ ಅಥವಾ ಆಧಾರ್)",
+      "hi-IN": "आयु प्रमाण (जन्म प्रमाण पत्र, मतदाता पहचान पत्र या आधार कार्ड)"
+    },
+    {
+      "en-IN": "Aadhaar Card and Address / Residence Proof",
+      "ta-IN": "ஆதார் அட்டை மற்றும் முகவரிச் சான்று",
+      "kn-IN": "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ವಿಳಾಸ ಪುರಾವೆ",
+      "hi-IN": "आधार कार्ड और निवास प्रमाण"
+    },
+    {
+      "en-IN": "BPL Card or Income / Destitute Eligibility Proof",
+      "ta-IN": "BPL குடும்ப அட்டை அல்லது வருமான / ஆதரவற்ற நிலைச் சான்று",
+      "kn-IN": "ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ ಅಥವಾ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+      "hi-IN": "बीपीएल राशन कार्ड या आय प्रमाण पत्र"
+    },
+    {
+      "en-IN": "Bank Account Passbook Copy for DBT Pension Credit",
+      "ta-IN": "நேரடி ஓய்வூதிய வரவுக்கான வங்கி கணக்குப் புத்தக நகல்",
+      "kn-IN": "ಪಿಂಚಣಿ ಜಮೆಗಾಗಿ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಪ್ರತಿ",
+      "hi-IN": "पेंशन भुगतान हेतु बैंक पासबुक की प्रति"
+    }
+  ],
+  "title": {
+    "en-IN": "Old Age Pension Application",
+    "ta-IN": "முதியோர் ஓய்வூதிய விண்ணப்பம்",
+    "kn-IN": "ವೃದ್ಧಾಪ್ಯ ಪಿಂಚಣಿ ಅರ್ಜಿ",
+    "hi-IN": "वृद्धावस्था पेंशन आवेदन"
+  },
+  "description": {
+    "en-IN": "Voice-assisted application form for senior citizen pension benefits.",
+    "ta-IN": "மூத்த குடிமக்கள் ஓய்வூதிய உதவித்தொகைக்கான குரல் வழி விண்ணப்பம்.",
+    "kn-IN": "ಹಿರಿಯ ನಾಗರಿಕರ ಪಿಂಚಣಿ ಸೌಲಭ್ಯಕ್ಕಾಗಿ ಧ್ವನಿ-ಸಹಾಯದ ಅರ್ಜಿ ನಮೂನೆ.",
+    "hi-IN": "वरिष्ठ नागरिक पेंशन लाभ के लिए आवाज-सहायता प्राप्त आवेदन पत्र।"
+  },
+  "supportedLanguages": ["ta-IN", "kn-IN", "hi-IN", "en-IN"],
+  "fields": [
+    {
+      "id": "full_name",
+      "order": 1,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Full Name",
+        "ta-IN": "முழுப் பெயர்",
+        "kn-IN": "ಪೂರ್ಣ ಹೆಸರು",
+        "hi-IN": "पूरा नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say your full name.",
+        "ta-IN": "தயவுசெய்து உங்கள் முழுப் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना पूरा नाम बताएं।"
+      },
+      "validation": {
+        "minLength": 2,
+        "maxLength": 100
+      }
+    },
+    {
+      "id": "father_or_husband_name",
+      "order": 2,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Father / Husband Name",
+        "ta-IN": "தந்தை / கணவர் பெயர்",
+        "kn-IN": "ತಂದೆ / ಪತಿಯ ಹೆಸರು",
+        "hi-IN": "पिता / पति का नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say your father's or husband's name.",
+        "ta-IN": "தயவுசெய்து உங்கள் தந்தை அல்லது கணவர் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ತಂದೆ ಅಥವಾ ಪತಿಯ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने पिता या पति का नाम बताएं।"
+      },
+      "validation": {
+        "minLength": 2,
+        "maxLength": 100
+      }
+    },
+    {
+      "id": "date_of_birth",
+      "order": 3,
+      "type": "date",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Date of Birth",
+        "ta-IN": "பிறந்த தேதி",
+        "kn-IN": "ಜನ್ಮ ದಿನಾಂಕ",
+        "hi-IN": "जन्म तिथि"
+      },
+      "prompts": {
+        "en-IN": "Please say your date of birth.",
+        "ta-IN": "தயவுசெய்து உங்கள் பிறந்த தேதியைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಜನ್ಮ ದಿನಾಂಕವನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपनी जन्म तिथि बताएं।"
+      }
+    },
+    {
+      "id": "gender",
+      "order": 4,
+      "type": "select",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Gender",
+        "ta-IN": "பாலினம்",
+        "kn-IN": "ಲಿಂಗ",
+        "hi-IN": "लिंग"
+      },
+      "prompts": {
+        "en-IN": "Please say your gender.",
+        "ta-IN": "தயவுசெய்து உங்கள் பாலினத்தைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಲಿಂಗವನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना लिंग बताएं।"
+      },
+      "options": [
+        {
+          "value": "female",
+          "label": {
+            "en-IN": "Female",
+            "ta-IN": "பெண்",
+            "kn-IN": "ಮಹಿಳೆ",
+            "hi-IN": "महिला"
+          }
+        },
+        {
+          "value": "male",
+          "label": {
+            "en-IN": "Male",
+            "ta-IN": "ஆண்",
+            "kn-IN": "ಪುರುಷ",
+            "hi-IN": "पुरुष"
+          }
+        },
+        {
+          "value": "other",
+          "label": {
+            "en-IN": "Other",
+            "ta-IN": "மற்றவை",
+            "kn-IN": "ಇತರೆ",
+            "hi-IN": "अन्य"
+          }
+        }
+      ]
+    },
+    {
+      "id": "village",
+      "order": 5,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Village",
+        "ta-IN": "கிராமம்",
+        "kn-IN": "ಗ್ರಾಮ",
+        "hi-IN": "गाँव"
+      },
+      "prompts": {
+        "en-IN": "Please say the name of your village.",
+        "ta-IN": "தயவுசெய்து உங்கள் கிராமத்தின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಗ್ರಾಮದ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने गाँव का नाम बताएं।"
+      },
+      "validation": {
+        "minLength": 2,
+        "maxLength": 100
+      }
+    },
+    {
+      "id": "district",
+      "order": 6,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "District",
+        "ta-IN": "மாவட்டம்",
+        "kn-IN": "ಜಿಲ್ಲೆ",
+        "hi-IN": "जिला"
+      },
+      "prompts": {
+        "en-IN": "Please say the name of your district.",
+        "ta-IN": "தயவுசெய்து உங்கள் மாவட்டத்தின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने जिले का नाम बताएं।"
+      },
+      "validation": {
+        "minLength": 2,
+        "maxLength": 100
+      }
+    },
+    {
+      "id": "aadhaar_number",
+      "order": 7,
+      "type": "sensitive_digits",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Aadhaar Number",
+        "ta-IN": "ஆதார் எண்",
+        "kn-IN": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
+        "hi-IN": "आधार संख्या"
+      },
+      "prompts": {
+        "en-IN": "Please say your 12-digit Aadhaar number.",
+        "ta-IN": "தயவுசெய்து உங்கள் 12 இலக்க ஆதார் எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ 12 ಅಂಕಿಯ ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना 12 अंकों का आधार नंबर बताएं।"
+      },
+      "validation": {
+        "minLength": 12,
+        "maxLength": 12,
+        "pattern": "^\\d{12}$"
+      }
+    },
+    {
+      "id": "mobile_number",
+      "order": 8,
+      "type": "tel",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Mobile Number",
+        "ta-IN": "கைபேசி எண்",
+        "kn-IN": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "hi-IN": "मोबाइल नंबर"
+      },
+      "prompts": {
+        "en-IN": "Please say your 10-digit mobile number.",
+        "ta-IN": "தயவுசெய்து உங்கள் 10 இலக்க கைபேசி எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना 10 अंकों का मोबाइल नंबर बताएं।"
+      },
+      "validation": {
+        "minLength": 10,
+        "maxLength": 10,
+        "pattern": "^[6-9]\\d{9}$"
+      }
+    },
+    {
+      "id": "bank_account_number",
+      "order": 9,
+      "type": "sensitive_digits",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Bank Account Number",
+        "ta-IN": "வங்கி கணக்கு எண்",
+        "kn-IN": "ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆ",
+        "hi-IN": "बैंक खाता संख्या"
+      },
+      "prompts": {
+        "en-IN": "Please say your bank account number.",
+        "ta-IN": "தயவுசெய்து உங்கள் வங்கி கணக்கு எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना बैंक खाता नंबर बताएं।"
+      },
+      "validation": {
+        "minLength": 9,
+        "maxLength": 18,
+        "pattern": "^\\d{9,18}$"
+      }
+    }
+  ]
+}

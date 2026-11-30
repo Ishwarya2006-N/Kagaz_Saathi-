@@ -1,0 +1,262 @@
+{
+  "id": "widow-pension",
+  "version": "1.0.0",
+  "routeSlug": "widow-pension",
+  "schemeIds": ["central-ignwps", "tn-dwps"],
+  "category": "widow_pension",
+  "title": {
+    "en-IN": "Widow Pension Application Preparation",
+    "ta-IN": "விதவை ஓய்வூதிய விண்ணப்பத் தயாரிப்பு",
+    "kn-IN": "ವಿಧವಾ ಪಿಂಚಣಿ ಅರ್ಜಿ ಸಿದ್ಧತೆ",
+    "hi-IN": "विधवा पेंशन आवेदन तैयारी"
+  },
+  "description": {
+    "en-IN": "Voice-guided preparation draft for Central (IGNWPS) and State Widow Pension schemes.",
+    "ta-IN": "மத்திய (IGNWPS) மற்றும் மாநில விதவை ஓய்வூதிய திட்டங்களுக்கான குரல் வழி வரைவு.",
+    "kn-IN": "ಕೇಂದ್ರ (IGNWPS) ಮತ್ತು ರಾಜ್ಯ ವಿಧವಾ ಪಿಂಚಣಿ ಯೋಜನೆಗಳಿಗಾಗಿ ಧ್ವನಿ-ಮಾರ್ಗದರ್ಶಿತ ಕರಡು.",
+    "hi-IN": "केंद्र (IGNWPS) और राज्य विधवा पेंशन योजनाओं के लिए आवाज-सहायता प्राप्त ड्राफ्ट।"
+  },
+  "supportedLanguages": ["ta-IN", "kn-IN", "hi-IN", "en-IN"],
+  "pdfFilename": "SwarSathi_Widow_Pension_Draft.pdf",
+  "officialSourceReference": {
+    "authorityName": "NSAP / TNeGA Revenue & Social Welfare",
+    "sourceTitle": "IGNWPS & TNeGA Destitute Widow Pension Service Listing",
+    "sourceUrl": "https://www.myscheme.gov.in/schemes/ignwps",
+    "verificationStatus": "partially_verified"
+  },
+  "declarationText": {
+    "en-IN": "I confirm that the details above were spoken and reviewed by me to prepare this Widow Pension draft. I understand eligibility and destitute/BPL rules will be verified by the local Revenue / Social Welfare authority.",
+    "ta-IN": "விதவை ஓய்வூதிய வரைவுப் படிவத்தைத் தயாரிக்க மேலே உள்ள விவரங்கள் என்னால் கூறப்பட்டு சரிபார்க்கப்பட்டன என்பதை உறுதிப்படுத்துகிறேன். தகுதி விதிகள் உரிய அரசு அதிகாரியால் சரிபார்க்கப்படும்.",
+    "kn-IN": "ವಿಧವಾ ಪಿಂಚಣಿ ಕರಡು ತಯಾರಿಸಲು ಮೇಲಿನ ವಿವರಗಳನ್ನು ನನ್ನಿಂದ ಹೇಳಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ ಎಂದು ದೃಢೀಕರಿಸುತ್ತೇನೆ. ಅರ್ಹತಾ ನಿಯಮಗಳನ್ನು ಸಂಬಂಧಿತ ಸರ್ಕಾರಿ ಅಧಿಕಾರಿಗಳು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+    "hi-IN": "मैं पुष्टि करती हूँ कि इस विधवा पेंशन ड्राफ्ट के लिए ऊपर दिए गए विवरण मेरे द्वारा बोलकर दर्ज किए और जांचे गए हैं। पात्रता की जांच संबंधित सरकारी अधिकारी द्वारा की जाएगी।"
+  },
+  "documentChecklist": [
+    {
+      "en-IN": "Husband's Death Certificate issued by competent local body",
+      "ta-IN": "உரிய உள்ளாட்சி அமைப்பு வழங்கிய கணவரின் இறப்புச் சான்றிதழ்",
+      "kn-IN": "ಸಂಬಂಧಿತ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ ನೀಡಿರುವ ಪತಿಯ ಮರಣ ಪ್ರಮಾಣಪತ್ರ",
+      "hi-IN": "सक्षम स्थानीय निकाय द्वारा जारी पति का मृत्यु प्रमाण पत्र"
+    },
+    {
+      "en-IN": "Age proof and Aadhaar card of the applicant",
+      "ta-IN": "விண்ணப்பதாரரின் வயதுச் சான்று மற்றும் ஆதார் அட்டை",
+      "kn-IN": "ಅರ್ಜಿದಾರರ ವಯಸ್ಸಿನ ಪುರಾವೆ ಮತ್ತು ಆಧಾರ್ ಕಾರ್ಡ್",
+      "hi-IN": "आवेदिका का आयु प्रमाण और आधार कार्ड"
+    },
+    {
+      "en-IN": "Income / BPL Ration Card or Destitute Widow Certificate",
+      "ta-IN": "வருமானம் / வறுமைக்கோட்டுக்குக் கீழ் (BPL) குடும்ப அட்டை அல்லது ஆதரவற்ற விதவைச் சான்றிதழ்",
+      "kn-IN": "ಆದಾಯ / ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ ಅಥವಾ ನಿರ್ಗತಿಕ ವಿಧವಾ ಪ್ರಮಾಣಪತ್ರ",
+      "hi-IN": "आय / बीपीएल राशन कार्ड या निराश्रित विधवा प्रमाण पत्र"
+    },
+    {
+      "en-IN": "Bank account passbook copy for direct benefit transfer",
+      "ta-IN": "நேரடிப் பணப் பரிமாற்றத்திற்கான வங்கி கணக்குப் புத்தக நகல்",
+      "kn-IN": "ನೇರ ನಗದು ವರ್ಗಾವಣೆಗಾಗಿ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಪ್ರತಿ",
+      "hi-IN": "प्रत्यक्ष लाभ अंतरण (DBT) हेतु बैंक पासबुक की प्रति"
+    }
+  ],
+  "fields": [
+    {
+      "id": "full_name",
+      "order": 1,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Applicant Full Name",
+        "ta-IN": "விண்ணப்பதாரர் முழுப் பெயர்",
+        "kn-IN": "ಅರ್ಜಿದಾರರ ಪೂರ್ಣ ಹೆಸರು",
+        "hi-IN": "आवेदिका का पूरा नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say your full name.",
+        "ta-IN": "தயவுசெய்து உங்கள் முழுப் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना पूरा नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "father_or_husband_name",
+      "order": 2,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Late Husband's Name",
+        "ta-IN": "மறைந்த கணவர் பெயர்",
+        "kn-IN": "ದಿವಂಗತ ಪತಿಯ ಹೆಸರು",
+        "hi-IN": "दिवंगत पति का नाम"
+      },
+      "prompts": {
+        "en-IN": "Please say your late husband's full name.",
+        "ta-IN": "தயவுசெய்து உங்கள் மறைந்த கணவரின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ದಿವಂಗತ ಪತಿಯ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने दिवंगत पति का पूरा नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "date_of_birth",
+      "order": 3,
+      "type": "date",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Date of Birth",
+        "ta-IN": "பிறந்த தேதி",
+        "kn-IN": "ಜನ್ಮ ದಿನಾಂಕ",
+        "hi-IN": "जन्म तिथि"
+      },
+      "prompts": {
+        "en-IN": "Please say your date of birth, including day, month, and year.",
+        "ta-IN": "உங்கள் பிறந்த தேதி, மாதம் மற்றும் வருடத்தைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹುಟ್ಟಿದ ದಿನ, ತಿಂಗಳು ಮತ್ತು ವರ್ಷವನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपनी जन्म तिथि, महीना और साल बताएं।"
+      },
+      "validation": { "minAgeYears": 18 }
+    },
+    {
+      "id": "village",
+      "order": 4,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "Village / Town",
+        "ta-IN": "கிராமம் / நகரம்",
+        "kn-IN": "ಗ್ರಾಮ / ಪಟ್ಟಣ",
+        "hi-IN": "गाँव / शहर"
+      },
+      "prompts": {
+        "en-IN": "Please say your village or town name.",
+        "ta-IN": "உங்கள் கிராமம் அல்லது நகரத்தின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಗ್ರಾಮ ಅಥವಾ ಪಟ್ಟಣದ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने गाँव या शहर का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "district",
+      "order": 5,
+      "type": "text",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "District",
+        "ta-IN": "மாவட்டம்",
+        "kn-IN": "ಜಿಲ್ಲೆ",
+        "hi-IN": "जिला"
+      },
+      "prompts": {
+        "en-IN": "Please say your district name.",
+        "ta-IN": "உங்கள் மாவட்டத்தின் பெயரைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಹೆಸರನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपने जिले का नाम बताएं।"
+      },
+      "validation": { "minLength": 2, "maxLength": 100 }
+    },
+    {
+      "id": "bpl_or_destitute_status",
+      "order": 6,
+      "type": "select",
+      "required": true,
+      "sensitive": false,
+      "labels": {
+        "en-IN": "BPL Card or Low-Income Proof",
+        "ta-IN": "வறுமைக்கோட்டுக்குக் கீழ் (BPL) அட்டை உள்ளதா?",
+        "kn-IN": "ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಅಥವಾ ಕಡಿಮೆ ಆದಾಯ ಪುರಾವೆ",
+        "hi-IN": "बीपीएल कार्ड या कम आय का प्रमाण"
+      },
+      "prompts": {
+        "en-IN": "Do you have a BPL card or low-income certificate? Say Yes or No.",
+        "ta-IN": "உங்களிடம் BPL குடும்ப அட்டை அல்லது வருமானச் சான்று உள்ளதா? ஆம் அல்லது இல்லை எனச் சொல்லுங்கள்.",
+        "kn-IN": "ನಿಮ್ಮ ಬಳಿ ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಅಥವಾ ಕಡಿಮೆ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಇದೆಯೇ? ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎಂದು ಹೇಳಿ.",
+        "hi-IN": "क्या आपके पास बीपीएल कार्ड या कम आय का प्रमाणपत्र है? हाँ या नहीं कहें।"
+      },
+      "options": [
+        {
+          "value": "yes",
+          "label": {
+            "en-IN": "Yes, available",
+            "ta-IN": "ஆம், உள்ளது",
+            "kn-IN": "ಹೌದು, ಲಭ್ಯವಿದೆ",
+            "hi-IN": "हाँ, उपलब्ध है"
+          },
+          "synonyms": ["yes", "yeah", "available", "have", "bpl", "ஆம்", "உள்ளது", "ಹೌದು", "हाँ", "है"]
+        },
+        {
+          "value": "no",
+          "label": {
+            "en-IN": "No / To be verified",
+            "ta-IN": "இல்லை / சரிபார்க்க வேண்டும்",
+            "kn-IN": "ಇಲ್ಲ / ಪರಿಶೀಲಿಸಬೇಕು",
+            "hi-IN": "नहीं / सत्यापित होना बाकी"
+          },
+          "synonyms": ["no", "not", "none", "verify", "இல்லை", "ಇಲ್ಲ", "नहीं"]
+        }
+      ]
+    },
+    {
+      "id": "aadhaar_number",
+      "order": 7,
+      "type": "sensitive_digits",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Aadhaar Number",
+        "ta-IN": "ஆதார் எண்",
+        "kn-IN": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
+        "hi-IN": "आधार संख्या"
+      },
+      "prompts": {
+        "en-IN": "Please say your 12 digit Aadhaar number.",
+        "ta-IN": "உங்கள் 12 இலக்க ஆதார் எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ 12 ಅಂಕಿಯ ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना 12 अंकों का आधार नंबर बताएं।"
+      },
+      "validation": { "minLength": 12, "maxLength": 12, "pattern": "^\\d{12}$" }
+    },
+    {
+      "id": "mobile_number",
+      "order": 8,
+      "type": "tel",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Mobile Number",
+        "ta-IN": "கைபேசி எண்",
+        "kn-IN": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "hi-IN": "मोबाइल नंबर"
+      },
+      "prompts": {
+        "en-IN": "Please say your 10 digit mobile number.",
+        "ta-IN": "உங்கள் 10 இலக்க கைபேசி எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना 10 अंकों का मोबाइल नंबर बताएं।"
+      },
+      "validation": { "minLength": 10, "maxLength": 10, "pattern": "^[6-9]\\d{9}$" }
+    },
+    {
+      "id": "bank_account_number",
+      "order": 9,
+      "type": "sensitive_digits",
+      "required": true,
+      "sensitive": true,
+      "labels": {
+        "en-IN": "Bank Account Number",
+        "ta-IN": "வங்கி கணக்கு எண்",
+        "kn-IN": "ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆ",
+        "hi-IN": "बैंक खाता संख्या"
+      },
+      "prompts": {
+        "en-IN": "Please say your bank account number.",
+        "ta-IN": "உங்கள் வங்கி கணக்கு எண்ணைச் சொல்லுங்கள்.",
+        "kn-IN": "ದಯವಿಟ್ಟು ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ಹೇಳಿ.",
+        "hi-IN": "कृपया अपना बैंक खाता नंबर बताएं।"
+      },
+      "validation": { "minLength": 9, "maxLength": 18, "pattern": "^\\d+$" }
+    }
+  ]
+}
